@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PROJECT 1 XI PPLG A</string>
+    <string name="toast">Toast</string>
+    <string name="count">COUNT</string>
+    <string name="_0">0</string>
+    <string name="nama_moch_aldo_yufan_mahendra">Nama : Moch Aldo Yufan Mahendra</string>
+    <string name="biodata_diri">BIODATA DIRI</string>
+    <string name="todo">TODO</string>
+    <string name="kelas_xi_pplg_a">Kelas : XI PPLG A</string>
+    <string name="sekolah_smk_negeri_2_surakarta">Sekolah : SMK NEGERI 2 SURAKARTA</string>
+    <string name="no_23">No : 23</string>
+    <string name="biodata_diri1">BIODATA DIRI</string>
+</resources>
